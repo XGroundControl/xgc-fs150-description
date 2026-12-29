@@ -1,0 +1,48 @@
+apt:
+  depends:
+  - ros-jazzy-urdf
+  distribution: noble
+  install:
+  - ros-jazzy-xgc-fs150-description
+  package_architectures:
+    ros-jazzy-xgc-fs150-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-jazzy-xgc-fs150-description
+id: xgc-ros-jazzy-fs150-description
+kind: ros2-apt
+name: FS150 Description (Jazzy)
+ownership:
+  paths:
+  - /opt/ros/jazzy/share/fs150_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/packages/fs150_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/package_run_dependencies/fs150_description
+  - /opt/ros/jazzy/share/ament_index/resource_index/parent_prefix_path/fs150_description
+release:
+  apt_versions:
+    noble: 0.1.0-4
+  ci_workflow: ci.yml
+  ref: jazzy
+  repository: XGroundControl/xgc-fs150-description
+  workflow: release.yml
+ros:
+  distro: jazzy
+  packages:
+  - fs150_description
+schema: xgc2.product.v1
+summary: FS150 visual description for ROS Jazzy.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-jazzy-xgc-fs150-description
+
+    '
+  smoke_test: 'source /opt/ros/jazzy/setup.bash
+
+    ros2 pkg prefix fs150_description
+
+    test -f /opt/ros/jazzy/share/fs150_description/urdf/fs150_visual.urdf
+
+    '
+version: 0.1.0-4
