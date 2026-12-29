@@ -1,0 +1,43 @@
+apt:
+  depends:
+  - ros-noetic-urdf
+  distribution: focal
+  install:
+  - ros-noetic-xgc-fs150-description
+  package_architectures:
+    ros-noetic-xgc-fs150-description:
+    - amd64
+    - arm64
+  packages:
+  - ros-noetic-xgc-fs150-description
+id: xgc-ros-noetic-fs150-description
+kind: ros1-apt
+name: FS150 Description (Noetic)
+ownership:
+  paths:
+  - /opt/ros/noetic/share/fs150_description
+release:
+  apt_versions:
+    focal: 0.1.0-14
+  ci_workflow: ci.yml
+  ref: noetic
+  repository: XGroundControl/xgc-fs150-description
+  workflow: release.yml
+ros:
+  distro: noetic
+  packages:
+  - fs150_description
+schema: xgc2.product.v1
+summary: FS150 visual description for ROS Noetic.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-noetic-xgc-fs150-description
+
+    '
+  smoke_test: 'rospack find fs150_description
+
+    test -f /opt/ros/noetic/share/fs150_description/urdf/fs150_visual.urdf
+
+    '
+version: 0.1.0-14

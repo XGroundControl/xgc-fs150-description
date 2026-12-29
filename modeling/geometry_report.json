@@ -1,0 +1,97 @@
+{
+  "parameters": {
+    "model_name": "fs150_photo",
+    "units": "metres, kilograms, radians",
+    "motor_diagonal_m": 0.14,
+    "motor_span_x_m": 0.09,
+    "propeller_diameter_m": 0.076,
+    "rotor_z_m": 0.023,
+    "guard_radius_m": 0.0445,
+    "canopy_height_scale": 0.3,
+    "guard_bottom_z_m": 0.001,
+    "body_lower_width_m": 0.033,
+    "arm_root_width_m": 0.015,
+    "arm_tip_width_m": 0.008,
+    "arm_root_height_m": 0.012,
+    "arm_tip_height_m": 0.007,
+    "yellow_base_color_linear": [
+      1.0,
+      0.72,
+      0.002
+    ],
+    "nominal_total_mass_kg": 0.31,
+    "rotor_mass_kg": 0.002
+  },
+  "total_triangles": 47238,
+  "rotor_clearances": [
+    {
+      "rotor": 0,
+      "origin_m": [
+        0.045,
+        -0.05361902647381805,
+        0.023
+      ],
+      "blade_z_range_m": [
+        0.021016949743032455,
+        0.024983050256967544
+      ],
+      "stationary_gap_m": 0.002632624638515005,
+      "nearest_static_object": "guard_curved_support_0_0.6982224733625597",
+      "other_rotor_gap_m": 0.013999999999999999
+    },
+    {
+      "rotor": 1,
+      "origin_m": [
+        -0.045,
+        0.05361902647381805,
+        0.023
+      ],
+      "blade_z_range_m": [
+        0.021016949743032455,
+        0.024983050256967544
+      ],
+      "stationary_gap_m": 0.002632624638515005,
+      "nearest_static_object": "guard_curved_support_1_3.839815126952353",
+      "other_rotor_gap_m": 0.013999999999999999
+    },
+    {
+      "rotor": 2,
+      "origin_m": [
+        0.045,
+        0.05361902647381805,
+        0.023
+      ],
+      "blade_z_range_m": [
+        0.021016949743032455,
+        0.024983050256967544
+      ],
+      "stationary_gap_m": 0.002632624638515005,
+      "nearest_static_object": "guard_curved_support_2_-0.6982224733625598",
+      "other_rotor_gap_m": 0.013999999999999999
+    },
+    {
+      "rotor": 3,
+      "origin_m": [
+        -0.045,
+        -0.05361902647381805,
+        0.023
+      ],
+      "blade_z_range_m": [
+        0.021016949743032455,
+        0.024983050256967544
+      ],
+      "stationary_gap_m": 0.002632624638515005,
+      "nearest_static_object": "guard_curved_support_3_-3.839815126952353",
+      "other_rotor_gap_m": 0.013999999999999999
+    }
+  ],
+  "clearance_pass": true,
+  "guard_pair_intersections": {
+    "0-1": 0,
+    "0-2": 0,
+    "0-3": 0,
+    "1-2": 0,
+    "1-3": 0,
+    "2-3": 0
+  }
+}

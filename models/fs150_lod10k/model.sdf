@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <model name="fs150_lod10k_preview">
+    <static>true</static>
+    <link name="base_link">
+      <visual name="base_link_0">
+        <pose>0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://fs150_description/models/fs150_lod10k/meshes/base_link.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="rotor_0_0">
+        <pose>0.0450000018 -0.0536190271 0.023 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://fs150_description/models/fs150_lod10k/meshes/rotor_0.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="rotor_1_0">
+        <pose>-0.0450000018 0.0536190271 0.023 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://fs150_description/models/fs150_lod10k/meshes/rotor_1.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="rotor_2_0">
+        <pose>0.0450000018 0.0536190271 0.023 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://fs150_description/models/fs150_lod10k/meshes/rotor_2.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+      <visual name="rotor_3_0">
+        <pose>-0.0450000018 -0.0536190271 0.023 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <uri>model://fs150_description/models/fs150_lod10k/meshes/rotor_3.dae</uri>
+            <scale>1 1 1</scale>
+          </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
